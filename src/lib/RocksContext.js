@@ -1,6 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect, useState } from "react";
 import { INITIAL_ROCKS } from "@/data/rocks";
+import { todayChile } from "@/lib/format";
 
 const KEY = "rockdex_rocks_v1";
 const Ctx = createContext(null);
@@ -26,7 +27,7 @@ export function RocksProvider({ children }) {
   const addRock = (data) =>
     setRocks((prev) => {
       const id = prev.reduce((m, r) => Math.max(m, r.id), 0) + 1;
-      return [...prev, { ...data, id, registeredAt: new Date().toISOString().slice(0, 10) }];
+      return [...prev, { ...data, id, registeredAt: todayChile() }];
     });
   const updateRock = (id, data) => setRocks((prev) => prev.map((r) => (r.id === id ? { ...r, ...data } : r)));
   const deleteRock = (id) => setRocks((prev) => prev.filter((r) => r.id !== id));

@@ -2,6 +2,7 @@
 import { useMemo, useState } from "react";
 import { useRocks } from "@/lib/RocksContext";
 import { CLASSIFICATIONS } from "@/data/rocks";
+import { formatDate } from "@/lib/format";
 import RockForm from "./RockForm";
 
 const PAGE_SIZE = 8;
@@ -77,7 +78,7 @@ export default function RocksManager() {
                 <td className="px-3 py-2">{r.classification}</td>
                 <td className="px-3 py-2">{r.color}</td>
                 <td className="px-3 py-2"><span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${r.status === "active" ? "bg-emerald-100 text-emerald-800" : "bg-slate-200 text-slate-600"}`}>{r.status === "active" ? "Activa" : "Inactiva"}</span></td>
-                <td className="px-3 py-2">{r.registeredAt}</td>
+                <td className="px-3 py-2">{formatDate(r.registeredAt)}</td>
                 <td className="px-3 py-2 whitespace-nowrap">
                   <button className="mr-2 text-emerald-700 underline" onClick={() => setModal({ type: "edit", rock: r })}>Editar</button>
                   <button className="text-red-700 underline" onClick={() => setModal({ type: "delete", rock: r })}>Eliminar</button>
