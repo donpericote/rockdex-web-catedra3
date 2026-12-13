@@ -18,10 +18,10 @@ const FEATURES = [
 ];
 
 const SCREENS = [
-  { src: "/screens/screen-1.svg", alt: "Pantalla de inicio de la aplicación RockDex" },
-  { src: "/screens/screen-2.svg", alt: "Catálogo de rocas con filtros por clasificación" },
-  { src: "/screens/screen-3.svg", alt: "Resultado de un reconocimiento de roca" },
-  { src: "/screens/screen-4.svg", alt: "Colección personal y logros del usuario" },
+  { src: "/screens/screen-1.png", alt: "Pantalla de inicio de la aplicación RockDex" },
+  { src: "/screens/screen-2.png", alt: "Catálogo de rocas con filtros por clasificación" },
+  { src: "/screens/screen-3.png", alt: "Resultado de un reconocimiento de roca" },
+  { src: "/screens/screen-4.png", alt: "Colección personal y logros del usuario" },
 ];
 
 const FAQ = [
@@ -43,7 +43,7 @@ export default function Home() {
           <p className="mt-4 text-lg text-muted">{SITE.description}</p>
           <div id="descargar" className="mt-8 scroll-mt-24"><StoreButtons /></div>
         </div>
-        <Image src="/screens/screen-1.svg" alt="Vista de la aplicación RockDex en un teléfono" width={300} height={600} priority className="mx-auto h-auto w-56 drop-shadow-xl md:w-72" />
+        <Image src="/screens/screen-1.png" alt="Vista de la aplicación RockDex en un teléfono" width={300} height={600} priority className="mx-auto h-auto w-56 drop-shadow-xl md:w-72" />
       </section>
 
       <section id="caracteristicas" className="scroll-mt-16 bg-white py-14">

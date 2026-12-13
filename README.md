@@ -1,7 +1,8 @@
 # RockDex Web
+Catedra III
+Sitio web complementario de la aplicacion movil RockDex.
 
-Sitio web complementario de la aplicacion movil RockDex (Catedra III, Desarrollo de Soluciones Moviles, UCN).
-Incluye un sitio publico (landing y paginas legales) y un panel de administracion con dashboard y CRUD de rocas.
+Incluye un sitio publico y un panel de administracion con dashboard y CRUD de rocas.
 
 ## Funcionalidades
 
@@ -24,9 +25,9 @@ Next.js (App Router), React, Tailwind CSS 4, Recharts. Despliegue en Vercel.
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
-npm run build      # compilacion de produccion
-npm start          # sirve la compilacion
+npm run dev        
+npm run build      
+npm start          
 ```
 
 Variable opcional (URL publica para sitemap y Open Graph):

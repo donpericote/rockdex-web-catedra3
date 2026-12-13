@@ -5,7 +5,7 @@ export default function sitemap() {
   const pages = ["", "/privacidad", "/terminos", "/desregistro", "/soporte"];
   return pages.map((p) => ({
     url: `${SITE.url}${p}`,
-    lastModified: new Date("2026-12-10"),
+    lastModified: new Date("2026-12-08"),
     changeFrequency: p === "" ? "weekly" : "monthly",
     priority: p === "" ? 1 : 0.6,
   }));
